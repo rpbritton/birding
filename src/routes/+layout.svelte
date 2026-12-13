@@ -24,6 +24,8 @@
 			{#if config.repoUrl}
 				<a
 					href={config.repoUrl}
+					target="_blank"
+					rel="noopener noreferrer"
 					class="transition-colors hover:text-stone-600 dark:hover:text-stone-300">Source</a
 				>
 			{/if}

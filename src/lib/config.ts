@@ -5,5 +5,5 @@ export const config = {
 	homeUrl: '',
 	homeLabel: 'Home',
 	// Optional source repository link in the footer.
-	repoUrl: ''
+	repoUrl: 'https://github.com/rpbritton/birding'
 };
