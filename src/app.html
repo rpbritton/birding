@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<script>
+			(() => {
+				const emojis = ['🐦', '🦜', '🦅', '🦉', '🐧', '🦢', '🦩', '🦚', '🦃', '🐔', '🐤', '🐦‍🔥'];
+				const emoji = emojis[Math.floor(Math.random() * emojis.length)];
+				const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="86">${emoji}</text></svg>`;
+				const link = document.querySelector('link[rel="icon"]');
+				if (link) link.href = 'data:image/svg+xml,' + encodeURIComponent(svg);
+			})();
+		</script>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>
