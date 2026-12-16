@@ -1,8 +1,22 @@
 {
-	"albumPhotoCount": 95,
-	"photoCount": 95,
+	"albumPhotoCount": 96,
+	"photoCount": 96,
 	"duplicatesRemoved": 0,
 	"photos": [
+		{
+			"id": "AF1QipMH1HCdS8PHNnS2dsgJ8-M0Wf5AQHhV6Sxe6GH8",
+			"src": "/birds/bird-096-1600.webp",
+			"srcset": "/birds/bird-096-400.webp 400w, /birds/bird-096-800.webp 800w, /birds/bird-096-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "Common Chaffinch",
+			"location": "Rotorua Lakes District, New Zealand",
+			"latitude": -38.168752777777776,
+			"longitude": 176.25673333333333,
+			"takenAt": "2026-12-16T14:14:10.168Z",
+			"date": "2026-12-16",
+			"time": "14:14"
+		},
 		{
 			"id": "AF1QipPEXw24KyMB0ngxkQ4rfIvWC5AJnJVGCsJFVYuB",
 			"src": "/birds/bird-095-1600.webp",
