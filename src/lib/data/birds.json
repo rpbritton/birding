@@ -1,8 +1,36 @@
 {
-	"albumPhotoCount": 98,
-	"photoCount": 98,
+	"albumPhotoCount": 100,
+	"photoCount": 100,
 	"duplicatesRemoved": 0,
 	"photos": [
+		{
+			"id": "AF1QipNrENSX3YMddWLw_5cOLWqvCjalISNn46GErVH7",
+			"src": "/birds/bird-100-1600.webp",
+			"srcset": "/birds/bird-100-400.webp 400w, /birds/bird-100-800.webp 800w, /birds/bird-100-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "Whitehead",
+			"location": "Wellington, New Zealand",
+			"latitude": -41.31108888888889,
+			"longitude": 174.7320388888889,
+			"takenAt": "2026-12-19T15:25:34.939Z",
+			"date": "2026-12-19",
+			"time": "15:25"
+		},
+		{
+			"id": "AF1QipN8bwehQP94t4kOimCkBOfXReHBVjJs64KB3hq7",
+			"src": "/birds/bird-099-1600.webp",
+			"srcset": "/birds/bird-099-400.webp 400w, /birds/bird-099-800.webp 800w, /birds/bird-099-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "New Zealand Fantail",
+			"location": "Wellington, New Zealand",
+			"latitude": -41.294466666666665,
+			"longitude": 174.71345555555556,
+			"takenAt": "2026-12-19T12:29:52.143Z",
+			"date": "2026-12-19",
+			"time": "12:29"
+		},
 		{
 			"id": "AF1QipOhcuO4POyMU11twxMZKtqyBPf790apGhtLufl0",
 			"src": "/birds/bird-098-1600.webp",
