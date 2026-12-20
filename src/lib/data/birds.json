@@ -1,8 +1,50 @@
 {
-	"albumPhotoCount": 100,
-	"photoCount": 100,
+	"albumPhotoCount": 103,
+	"photoCount": 103,
 	"duplicatesRemoved": 0,
 	"photos": [
+		{
+			"id": "AF1QipPsUpu1mQQy5UG_g6RwUypZDoABmPm3Q-pp0F_p",
+			"src": "/birds/bird-103-1600.webp",
+			"srcset": "/birds/bird-103-400.webp 400w, /birds/bird-103-800.webp 800w, /birds/bird-103-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "Common Chaffinch",
+			"location": "Wellington, New Zealand",
+			"latitude": -41.29790277777778,
+			"longitude": 174.79229444444445,
+			"takenAt": "2026-12-20T12:30:45.750Z",
+			"date": "2026-12-20",
+			"time": "12:30"
+		},
+		{
+			"id": "AF1QipOzGHIA72iVWd-V9uj7FOAkXBfPXtfXuO3XeORv",
+			"src": "/birds/bird-102-1600.webp",
+			"srcset": "/birds/bird-102-400.webp 400w, /birds/bird-102-800.webp 800w, /birds/bird-102-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "Tui",
+			"location": "Wellington, New Zealand",
+			"latitude": -41.30383333333333,
+			"longitude": 174.7906361111111,
+			"takenAt": "2026-12-20T11:50:45.856Z",
+			"date": "2026-12-20",
+			"time": "11:50"
+		},
+		{
+			"id": "AF1QipNiV5wWrKv6bCjW6DJwO0N5UShsFJPDqbvDvau1",
+			"src": "/birds/bird-101-1600.webp",
+			"srcset": "/birds/bird-101-400.webp 400w, /birds/bird-101-800.webp 800w, /birds/bird-101-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "New Zealand Kaka",
+			"location": "Wellington, New Zealand",
+			"latitude": -41.30941388888888,
+			"longitude": 174.79415,
+			"takenAt": "2026-12-20T11:39:02.151Z",
+			"date": "2026-12-20",
+			"time": "11:39"
+		},
 		{
 			"id": "AF1QipNrENSX3YMddWLw_5cOLWqvCjalISNn46GErVH7",
 			"src": "/birds/bird-100-1600.webp",
