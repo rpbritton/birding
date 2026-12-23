@@ -1,8 +1,22 @@
 {
-	"albumPhotoCount": 103,
-	"photoCount": 103,
+	"albumPhotoCount": 104,
+	"photoCount": 104,
 	"duplicatesRemoved": 0,
 	"photos": [
+		{
+			"id": "AF1QipMvCULhA7lVZnCgAOPwwVvqj5lk1XZQ9aYT-31M",
+			"src": "/birds/bird-104-1600.webp",
+			"srcset": "/birds/bird-104-400.webp 400w, /birds/bird-104-800.webp 800w, /birds/bird-104-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "White-faced Heron",
+			"location": "Taupō District, New Zealand",
+			"latitude": -38.65923611111111,
+			"longitude": 175.92198888888888,
+			"takenAt": "2026-12-23T14:53:35.058Z",
+			"date": "2026-12-23",
+			"time": "14:53"
+		},
 		{
 			"id": "AF1QipPsUpu1mQQy5UG_g6RwUypZDoABmPm3Q-pp0F_p",
 			"src": "/birds/bird-103-1600.webp",
