@@ -1,8 +1,22 @@
 {
-	"albumPhotoCount": 108,
-	"photoCount": 108,
+	"albumPhotoCount": 109,
+	"photoCount": 109,
 	"duplicatesRemoved": 0,
 	"photos": [
+		{
+			"id": "AF1QipNcl4ybp4gqWlmRCpZMz4Rh447Q9DaYMRY1W1_Q",
+			"src": "/birds/bird-109-1600.webp",
+			"srcset": "/birds/bird-109-400.webp 400w, /birds/bird-109-800.webp 800w, /birds/bird-109-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "Black-billed Gull",
+			"location": "Queenstown-Lakes District, New Zealand",
+			"latitude": -45.03114722222222,
+			"longitude": 168.66180555555556,
+			"takenAt": "2026-12-27T17:38:29.479Z",
+			"date": "2026-12-27",
+			"time": "17:38"
+		},
 		{
 			"id": "AF1QipNWnkBRDGzJQt_VBNIYwOlmZMvXw15MQ1N73rHn",
 			"src": "/birds/bird-108-1600.webp",
