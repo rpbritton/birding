@@ -1,8 +1,36 @@
 {
-	"albumPhotoCount": 109,
-	"photoCount": 109,
+	"albumPhotoCount": 111,
+	"photoCount": 111,
 	"duplicatesRemoved": 0,
 	"photos": [
+		{
+			"id": "AF1QipMjvbuDAu94cQ7pCS9c0fP2ql8_SxfQPclWyMx8",
+			"src": "/birds/bird-111-1600.webp",
+			"srcset": "/birds/bird-111-400.webp 400w, /birds/bird-111-800.webp 800w, /birds/bird-111-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "Silver Gull",
+			"location": "Southland, New Zealand",
+			"latitude": -44.668055555555554,
+			"longitude": 167.92643333333334,
+			"takenAt": "2027-01-01T14:34:39.041Z",
+			"date": "2027-01-01",
+			"time": "14:34"
+		},
+		{
+			"id": "AF1QipOfEtDEGWGBA-VmHRP6jQB3LeA9vTDH0y6d_KkU",
+			"src": "/birds/bird-110-1600.webp",
+			"srcset": "/birds/bird-110-400.webp 400w, /birds/bird-110-800.webp 800w, /birds/bird-110-1600.webp 1600w",
+			"width": 1600,
+			"height": 2133,
+			"species": "Kea",
+			"location": "Fiordland Community, New Zealand",
+			"latitude": -45.02789722222222,
+			"longitude": 168.01097777777778,
+			"takenAt": "2027-01-01T12:00:26.264Z",
+			"date": "2027-01-01",
+			"time": "12:00"
+		},
 		{
 			"id": "AF1QipNcl4ybp4gqWlmRCpZMz4Rh447Q9DaYMRY1W1_Q",
 			"src": "/birds/bird-109-1600.webp",
